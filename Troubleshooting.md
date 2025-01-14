@@ -23,9 +23,9 @@ This solution works if you are using conda environment:
 
 You may get this error:
 
-`   File "/opt/applications/myami/3.6/lib64/python3.9/site-packages/numextension/__init__.py", line 17, in <module>`
-   `import _numextension`
-   `ModuleNotFoundError: No module named '_numextension'`
+    File "/opt/applications/myami/3.6/lib64/python3.9/site-packages/numextension/__init__.py", line 17, in <module>
+    import _numextension
+    ModuleNotFoundError: No module named '_numextension'
 
 because it is looking for _numextension.so inside numextension directory (instead numextension.cpython-39-x86_64-linux-gnu.so is created.
 
