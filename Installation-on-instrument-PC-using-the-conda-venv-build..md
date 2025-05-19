@@ -1,4 +1,4 @@
-h2. Download the two zip files that contain PC supporting packages and a copy of git clone.
+##  Download the two zip files that contain PC supporting packages and a copy of git clone.
 
 [leginon-py3.venv-amd64.zip](https://emg.nysbc.org/attachments/23108)
 [leginon-py3.v300.zip](https://emg.nysbc.org/attachments/24863)
@@ -13,13 +13,13 @@ h2. Download the two zip files that contain PC supporting packages and a copy of
 4. You are now finished "installation required for all instruments" in [Installation on the Instrument Computers](https://emg.nysbc.org/projects/leginon/wiki/Installation_on_the_instrument_computers)
 5. Continue on configurations for individual instruments.
 
-h2. To run:
+## To run:
 
 1. navigate to .\Desktop\Leginon-install\leginon-py3\
 2. double click on start.bat to run main leginon program
 or double click on launcher.bat to run leginon client
 
-h2. How to use your own git clone in this setup
+## How to use your own git clone in this setup
 
 1. Rename leginon-py3\ to leginon-py3-bak
 2. Use git tools to clone the branch you want to a subdirectory of .\Desktop\Leginon-install\ named as leginon-py3
