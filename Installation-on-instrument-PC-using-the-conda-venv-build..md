@@ -23,4 +23,16 @@ or double click on launcher.bat to run leginon client
 
 1. Rename leginon-py3\ to leginon-py3-bak
 2. Use git tools to clone the branch you want to a subdirectory of .\Desktop\Leginon-install\ named as leginon-py3
-2. Copy all the bat files from leginon-py3-bak\ that set up environments for running to your clone.
+3. Copy all the bat files from leginon-py3-bak\ that set up environments for running to your clone.
+
+## Add dependencies that is in newer git checkout, for example, tifffile
+
+1. Find cmd.exe from Windows's Search and open that which will give you a prompt ">" to run command.
+2. > cd .\Desktop\Leginon-install\leginon-py3\
+3. > py3.bat
+4. python> exit()
+
+* step 3 and 4 gives a windows shell with the environment set up.  You can now use pip to install the python dependency you want.
+For example:
+
+1. > pip install tifffile
