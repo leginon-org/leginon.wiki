@@ -3,6 +3,8 @@
 leginon-py3.venv-amd64.zip	
 leginon-py3.v300.zip
 
+## Big thanks to Cesar Mena for creating these.
+
 1. copy the zip files to a directory (Leginon-install in this example)	
 2. unzip the files	
 3. unblock the folder extracted in Windows PowerShell	
