@@ -1,6 +1,6 @@
-h1. numextension compilation issue
+# numextension compilation issue
 
-h2, distutils deprecation
+## distutils deprecation
 
 If you get this error while running setup.py install or pip install because numpy is of newer version than 1.23.0
 
@@ -17,7 +17,7 @@ This solution works if you are using conda environment:
 
 `conda install "setuptools <65"`
 
-h1. _numextension.so file not found after the module is compiled successfully.
+# _numextension.so file not found after the module is compiled successfully.
 
 You may get this error:
 
