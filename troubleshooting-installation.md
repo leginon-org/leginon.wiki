@@ -17,7 +17,7 @@ This solution works if you are using conda environment:
 
 `conda install "setuptools <65"`
 
-# _numextension.so file not found after the module is compiled successfully.
+## _numextension.so file not found after the module is compiled successfully.
 
 You may get this error:
 
